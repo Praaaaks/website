@@ -109,15 +109,6 @@ main {
     max-width: 850px;
 }
 
-.eyebrow {
-    color: var(--accent);
-
-    font-size: 0.8rem;
-    font-weight: 700;
-
-    letter-spacing: 0.12em;
-}
-
 .hero h1 {
     margin: 20px 0;
 
